@@ -19,7 +19,7 @@ js-sys = "0.3.77"
 # all the `std::fmt` and `std::panicking` infrastructure, so isn't great for
 # code size when deploying.
 console_error_panic_hook = { version = "0.1.7", optional = true }
-image_hasher = "3.0.0"
+image_hasher = "4.0.0"
 img_hash = "3.2.0"
 
 [dev-dependencies]
